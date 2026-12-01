@@ -121,6 +121,15 @@ kptools -p -i out/arch/arm64/boot/Image \
 7. **`scripts/extract-cert.c` 需要兼容 OpenSSL 3+。** 它用的 `ENGINE_*` 在新版 OpenSSL 上
    链接失败；本项目不签名模块，所以把 pkcs11 分支改成直接报错即可（`build.sh` 已包含这段修改）。
 
+## 版本与发布
+
+发布 tag 采用 `socrates-YYYYMMDD`（代号 + 日期），例：`socrates-20261201`。
+内核 banner 里的 `#N-TNXG` 是同一份构建的内部编号，可用 `uname -a` 与 release 对应：
+
+```text
+#3-TNXG SMP PREEMPT Tue Dec 1 18:03:28 CST 2026
+```
+
 ## 验证
 
 ```bash
