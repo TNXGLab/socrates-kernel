@@ -1,6 +1,7 @@
-# Redmi K60 Pro 内核 · Hoshiuta（星之歌）
+# socrates-kernel
 
-型号 `22127RK46C`，代号 `socrates`。自编译 GKI 5.15 内核：**SukiSU Nova（内置模式）+ KPM + SUSFS**。
+**Redmi K60 Pro**（型号 `22127RK46C`，代号 `socrates`）自编译 GKI 5.15 内核：
+**SukiSU Nova（内置模式）+ KPM + SUSFS**。内部代号 Hoshiuta（星之歌）。
 
 基于 AOSP `kernel/common` 的 `android13-5.15` 分支构建，直接使用设备原厂 `/proc/config.gz`
 作为配置基线，因此 `vendor_dlkm` 与 `vendor_boot` 里全部 622 个厂商模块的 MODVERSIONS CRC
