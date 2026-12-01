@@ -1,0 +1,16 @@
+# build inputs and outputs
+/src/
+/out/
+/toolchain/
+/stock/
+/diagnostics/
+/ota/
+
+# build artifacts
+*.img
+*.ko
+*.kpm
+*.o
+*.tar.gz
+*.part
+*.log
